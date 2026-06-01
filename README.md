@@ -1,4 +1,4 @@
-# Portfolio — Michael Smith
+# Portfolio — Youssef Jaafar
 
 A single-page dark portfolio built with React, Vite, TypeScript, Tailwind CSS, GSAP, Framer Motion, and hls.js.
 
